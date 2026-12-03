@@ -19,7 +19,7 @@
       <div class="card shadow-sm mb-4 bg-warning">
         <div class="card-body">
           <div class="row align-items-end g-3">
-            <! -- City Input -->
+            <!-- City Input -->
             <div class="col-12 col-md-5">
               <label for="city" class="form-label">City</label>
               <select id="city" class="form-select">
@@ -36,7 +36,7 @@
               </select>
             </div>
 
-            <! -- Days Input -->
+            <!-- Days Input -->
             <div class="col-6 col-md-3">
               <label for="days" class="form-label">Days (1 - 16)</label>
               <input
@@ -49,9 +49,12 @@
               />
             </div>
 
-            <! -- Forecast Button -->
+            <!-- Forecast Button -->
             <div class="col-6 col-md-4">
-              <button id="forecast-btn" class="btn btn-outline-dark">
+              <button
+                id="forecast-btn"
+                class="btn btn-outline-dark w-100 fw-bold"
+              >
                 Get Forecast
               </button>
             </div>
@@ -59,8 +62,8 @@
         </div>
       </div>
 
-      <p id="status"></p>
-      <ul id="results" class="list-group"></ul>
+      <p id="status" class="text-light fw-bold"></p>
+      <ul id="results" class="list-group shadow-sm"></ul>
     </main>
 
     <script src="script.js"></script>
