@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Truck Planner</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-dark">
+    <main class="container py-5">
+      <h1 class="display-4 text-warning fw-bold">
+        The Snack Feed Truck Planner
+      </h1>
+      <p class="text-info lead">Where should we park this week?</p>
+
+      <div class="card shadow-sm mb-4 bg-warning">
+        <div class="card-body">
+          <div class="row align-items-end g-3">
+            <! -- City Input -->
+            <div class="col-12 col-md-5">
+              <label for="city" class="form-label">City</label>
+              <select id="city" class="form-select">
+                <option value="">Choose a city...</option>
+                <option value="latitude=35.22709&longitude=-80.84313">
+                  Charlotte
+                </option>
+                <option value="latitude=38.70428&longitude=-77.22776">
+                  Lorton
+                </option>
+                <option value="latitude=40.68149&longitude=-73.83652">
+                  Queens
+                </option>
+              </select>
+            </div>
+
+            <! -- Days Input -->
+            <div class="col-6 col-md-3">
+              <label for="days" class="form-label">Days (1 - 16)</label>
+              <input
+                type="number"
+                id="days"
+                class="form-control"
+                min="1"
+                max="16"
+                value="3"
+              />
+            </div>
+
+            <! -- Forecast Button -->
+            <div class="col-6 col-md-4">
+              <button id="forecast-btn" class="btn btn-outline-dark">
+                Get Forecast
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p id="status"></p>
+      <ul id="results" class="list-group"></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
